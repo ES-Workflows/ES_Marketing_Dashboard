@@ -6,7 +6,8 @@ permissions:
 
 on:
   schedule:
-    - cron: '*/1000 * * * *'
+    - cron: '0 8,17 * * *'
+      timezone: 'Pacific/Auckland'
   workflow_dispatch:  # allow manual trigger
 
 jobs:
